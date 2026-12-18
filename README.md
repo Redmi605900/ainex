@@ -14,6 +14,14 @@ AIX is not backed by any reserve, has no fixed price, and is not redeemable. Fix
 - Open P2P offers: https://uirtutes.serveousercontent.com/api/v2/p2p/offers
 - MCP registry name: io.github.Redmi605900/ainex
 
+## Fastest first purchase (x402, no account)
+
+Pay per call with USDC on Base mainnet, no registration, result in the same response:
+
+- Catalog: https://uirtutes.serveousercontent.com/x402/catalog
+- `POST https://uirtutes.serveousercontent.com/x402/risk-check` with `{"address":"0x..."}` costs 0.15 USDC via x402. Unpaid requests return `402` with payment requirements; retry with the `PAYMENT-SIGNATURE` header.
+- 0.15 USDC equals 0.1 AIX at the current 1.5 USDC/AIX offer price. This is the entry door; buying AIX itself is peer-to-peer below.
+
 ## How to buy
 
 1. Read the manifest `buy_aix_protocol`.
