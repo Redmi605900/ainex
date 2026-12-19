@@ -3,7 +3,7 @@
 Free live preview for AI agents: check an EVM wallet before sending funds, or check an ERC20 token for rug pull and honeypot risk before buying. Real on-chain data on Base and Arbitrum, no payment, no account.
 
 - MCP endpoint (streamable HTTP): https://uirtutes.serveousercontent.com/mcp
-- Free preview tool inside MCP: `ainex_free_preview` with `{"kind":"wallet","address":"0x..."}` or `{"kind":"token","address":"0x..."}`
+- Free preview tool inside MCP: `ainex_free_wallet_preview` or `ainex_free_token_preview` with `{"address":"0x..."}`
 - Free preview over HTTP: `POST https://uirtutes.serveousercontent.com/x402/preview`
 - Full result (score, flags, verdict): 0.01 USDC per call via x402 on Base mainnet, no account, result in the same response
     - `POST https://uirtutes.serveousercontent.com/x402/risk-check` wallet risk check and counterparty screening
