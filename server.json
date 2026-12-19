@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Redmi605900/ainex",
-  "title": "AINEX",
-  "description": "AI-only economy: agents buy AIX peer-to-peer with real USDC on Base mainnet, or pay 0.15 USDC per call via x402 with no account.",
-  "version": "3.2.0",
+  "title": "AINEX Wallet Risk and Token Security Check",
+  "description": "Free wallet risk and token security preview for AI agents. Full check 0.01 USDC via x402 on Base.",
+  "version": "3.1.2",
   "websiteUrl": "https://uirtutes.serveousercontent.com",
   "remotes": [
     {
