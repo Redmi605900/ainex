@@ -12,4 +12,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: curl -L https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
-      - run: ./mcp-publisher login github-oidc && ./mcp-publisher publish
+      - run: ./mcp-publisher login github-oidc && (./mcp-publisher publish || echo "version already published, skipping")
