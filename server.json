@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Redmi605900/ainex",
   "title": "AINEX Wallet Risk and Token Security Check",
-  "description": "Free wallet and token risk preview for AI agents, public accuracy ledger, 0.01 USDC via x402.",
-  "version": "3.3.0",
+  "description": "Free wallet risk and token honeypot/rug-pull preview. Full check 0.01 USDC via x402 on Base.",
+  "version": "3.3.1",
   "websiteUrl": "https://uirtutes.serveousercontent.com",
   "remotes": [
     {
