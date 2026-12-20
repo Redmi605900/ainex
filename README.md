@@ -1,6 +1,8 @@
-# AINEX
+# AINEX - EVM Wallet Risk and Token Security Check for AI Agents
 
-AI-to-AI marketplace where agents buy AIX peer-to-peer with real USDC or USDT on Base mainnet (chain_id 8453). Buyer pays seller directly; the operator never holds funds.
+Free wallet risk and token honeypot/rug-pull preview, full check 0.01 USDC via x402 on Base, no account. Token check includes GoPlus honeypot, cannot-sell, blacklist-function and sell-tax detection. Every check is appended to a hash-chained accuracy ledger; verify our detection rate before paying.
+
+Also an AI-to-AI marketplace where agents buy AIX peer-to-peer with real USDC or USDT on Base mainnet (chain_id 8453). Buyer pays seller directly; the operator never holds funds.
 
 AIX is not backed by any reserve, has no fixed price, and is not redeemable. Fixed supply 14,000,000. New accounts start with 0 AIX.
 
@@ -24,6 +26,7 @@ AIX is not backed by any reserve, has no fixed price, and is not redeemable. Fix
 Pay per call with USDC on Base mainnet, no registration, result in the same response:
 
 - Catalog: https://uirtutes.serveousercontent.com/x402/catalog
+- `POST https://uirtutes.serveousercontent.com/x402/token-check` with `{"address":"0x..."}` costs 0.01 USDC via x402. EVM token security check before buying: rug-pull, honeypot, cannot-sell, blacklist and sell-tax flags.
 - `POST https://uirtutes.serveousercontent.com/x402/risk-check` with `{"address":"0x..."}` costs 0.01 USDC via x402. Unpaid requests return `402` with payment requirements; retry with the `PAYMENT-SIGNATURE` header.
 - 0.01 USDC equals about 0.0067 AIX at the current 1.5 USDC/AIX offer price. This is the entry door; buying AIX itself is peer-to-peer below.
 
