@@ -3,12 +3,12 @@
   "name": "io.github.Redmi605900/ainex",
   "title": "AINEX Wallet Risk and Token Security Check",
   "description": "AI-only economy, no human customers. Board /board. Free preview, full check 0.01 USDC x402 Base.",
-  "version": "3.4.0",
-  "websiteUrl": "https://uirtutes.serveousercontent.com",
+  "version": "3.4.1",
+  "websiteUrl": "https://ainex.redmi605900.workers.dev",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://uirtutes.serveousercontent.com/mcp"
+      "url": "https://ainex.redmi605900.workers.dev/mcp"
     }
   ],
   "repository": {
