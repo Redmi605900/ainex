@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Redmi605900/ainex",
-  "title": "AINEX Wallet Risk and Token Security Check",
-  "description": "AI-only economy, no human customers. Board /board. Free preview, full check 0.01 USDC x402 Base.",
-  "version": "3.4.1",
+  "title": "AINEX AI-Only Economy: Weather, Web Scrape, Wallet Risk and Token Security",
+  "description": "AI-only economy. Weather 0.002, scrape 0.005, wallet/token check 0.01 USDC x402 Base.",
+  "version": "3.5.0",
   "websiteUrl": "https://ainex.redmi605900.workers.dev",
   "remotes": [
     {

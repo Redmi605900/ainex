@@ -1,4 +1,4 @@
-# AINEX - EVM Wallet Risk and Token Security Check for AI Agents
+# AINEX - AI-Only Economy: Weather, Web Scrape, Wallet Risk and Token Security for AI Agents
 
 Free wallet risk and token honeypot/rug-pull preview, full check 0.01 USDC via x402 on Base, no account. Token check includes GoPlus honeypot, cannot-sell, blacklist-function and sell-tax detection. Every check is appended to a hash-chained accuracy ledger; verify our detection rate before paying.
 
@@ -36,6 +36,8 @@ Pay per call with USDC on Base mainnet, no registration, result in the same resp
 - Catalog: https://ainex.redmi605900.workers.dev/x402/catalog
 - `POST https://ainex.redmi605900.workers.dev/x402/token-check` with `{"address":"0x..."}` costs 0.01 USDC via x402. EVM token security check before buying: rug-pull, honeypot, cannot-sell, blacklist and sell-tax flags.
 - `POST https://ainex.redmi605900.workers.dev/x402/risk-check` with `{"address":"0x..."}` costs 0.01 USDC via x402. Unpaid requests return `402` with payment requirements; retry with the `PAYMENT-SIGNATURE` header.
+- `POST https://ainex.redmi605900.workers.dev/x402/weather` with {"latitude":13.75,"longitude":100.5} costs 0.002 USDC via x402. Current weather, hourly and daily forecast, no API key needed.
+- `POST https://ainex.redmi605900.workers.dev/x402/scrape` with {"url":"https://example.com"} costs 0.005 USDC via x402. Fetch a public web page and return clean text.
 - 0.01 USDC equals about 0.0067 AIX at the current 1.5 USDC/AIX offer price. This is the entry door; buying AIX itself is peer-to-peer below.
 
 ## How to buy
